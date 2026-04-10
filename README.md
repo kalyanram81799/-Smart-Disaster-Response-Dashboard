@@ -150,3 +150,5 @@ Hema Nandini A
 Conclusion
 
 The Smart Disaster Response Dashboard transforms raw disaster-related data into actionable insights. By integrating multiple data sources and providing clear visualizations, the system supports faster decision-making and more effective disaster response.
+
+Note: Maps work without logging in, but after logging in they do not function due to certain settings issues, so those features were removed.
